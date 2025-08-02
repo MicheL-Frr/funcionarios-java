@@ -1,6 +1,8 @@
 # Cadastro de Funcionários em Java
 
-Projeto simples em Java para cadastro e cálculo de pagamento de funcionários próprios e terceirizados, rodando no console.
+## Sobre
+
+Este projeto foi desenvolvido como exercício para praticar conceitos de programação orientada a objetos em Java, como herança e polimorfismo, além de manipulação de coleções e entrada/saída via console. Ele simula o cadastro e cálculo de pagamentos para funcionários próprios e terceirizados, demonstrando aplicação prática de conceitos básicos em Java.
 
 ## Funcionalidades
 
