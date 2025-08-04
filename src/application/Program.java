@@ -14,34 +14,36 @@ public class Program {
 
 		Locale.setDefault(Locale.US);
 		Scanner sc = new Scanner(System.in);
+		
 		List<Employee> list = new ArrayList<>();
 		
-		System.out.println("Quantidade de funcionários para cadastro:");
+		System.out.print("Quantidade de funcionários para cadastro: ");
 		int N = sc.nextInt();
 		sc.nextLine();
 
 		for (int i = 1; i <= N; i++) {
-			System.out.println("Employee #" + i + "data:");
-			System.out.println("Funcionário tercerizado? (sim/nao)");
-			String tercerizado = sc.nextLine();
-			System.out.println("Qual nome do funcionário?");
+			System.out.println();
+			System.out.println("Employee #" + i + " data:");
+			System.out.print("Tercerizado (s/n)? ");
+			char tercerizado = sc.next().charAt(0);
+			sc.nextLine();
+			System.out.print("Nome: ");
 			String name = sc.nextLine();
-			System.out.println("Quantas horas de trabalho?");
+			System.out.print("Horas trabalhadas: ");
 			Integer hours = sc.nextInt();
 			sc.nextLine();
-			System.out.println("Qual valor por hora?");
+			System.out.print("Valor por hora: ");
 			Double valuePerHour = sc.nextDouble();
 			sc.nextLine();
-			Employee emp;
-			if (tercerizado.equals("sim")) {
-				System.out.println("Digite a despesa adicional");
+			if (tercerizado == 's') {
+				System.out.println("Despesa adicional: ");
 				Double additionalCharge = sc.nextDouble();
 				sc.nextLine();
-				emp = new OutsourcedEmployee(name, hours, valuePerHour, additionalCharge);
+				list.add(new OutsourcedEmployee(name, hours, valuePerHour, additionalCharge));
 			} else {
-				emp = new Employee(name, hours, valuePerHour);
+				list.add(new Employee(name, hours, valuePerHour));
 			}
-			list.add(emp);
+			
 		}
 		
 		System.out.println();
